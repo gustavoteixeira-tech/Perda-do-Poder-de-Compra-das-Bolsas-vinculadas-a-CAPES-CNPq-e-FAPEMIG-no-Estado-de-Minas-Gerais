@@ -123,7 +123,7 @@ O arquivo `bolsas-cotas-concedidas.csv` é distribuído como publicado pelo Esta
 
 ## Licença
 
-*A definir pelo autor.* Sugestão: licença de software (por exemplo, MIT) para o código, CC BY 4.0 para o texto e manutenção das condições de uso originais para as bases de dados.
+*A definir pelo autor.* 
 
 ## Como citar
 
