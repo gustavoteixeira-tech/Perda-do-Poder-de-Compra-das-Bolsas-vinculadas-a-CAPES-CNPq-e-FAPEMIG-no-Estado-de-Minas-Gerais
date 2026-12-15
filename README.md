@@ -16,7 +16,7 @@ O repositório reúne as três bases de dados brutas, o notebook que as processa
 | `bolsas_cnpq_valor_mensal_mg.xlsx` | Dados (CNPq) | Pagamentos de bolsas do CNPq em MG, com valor mensal estimado |
 | `CAPES_bolsas_valor_mensal_2002-2025.xlsx` | Dados (CAPES) | Bolsas da CAPES por UF, modalidade e ano, com valor mensal |
 | `script_bolsas.ipynb` | Código | Notebook Jupyter/Colab com todo o pipeline e as análises |
-| `artigo_em_fase_de_construção.docx` | Texto | Artigo científico em formato IMRaD, nas normas ABNT |
+| `artigo_bolsas.docx` | Texto | Artigo científico em formato IMRaD, nas normas ABNT |
 
 ```
 .
@@ -25,7 +25,7 @@ O repositório reúne as três bases de dados brutas, o notebook que as processa
 ├── bolsas_cnpq_valor_mensal_mg.xlsx
 ├── CAPES_bolsas_valor_mensal_2002-2025.xlsx
 ├── script_bolsas.ipynb
-└── artigo_em_fase_de_construção.docx
+└── artigo_bolsas.docx
 ```
 
 ---
@@ -95,16 +95,16 @@ Bibliotecas: `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `openpyxl` e `
 
 ---
 
-## Artigo: `artigo_em_fase_de_construção.docx`
+## Artigo: `artigo_bolsas.docx`
 
-Artigo em formato **IMRaD**, nas normas ABNT, com resumo e abstract, 8 figuras, 10 tabelas e 3 quadros. Principais resultados:
+Artigo em formato **IMRaD**, nas normas ABNT, com resumo, 8 figuras, 10 tabelas e 3 quadros. Principais resultados:
 
 - Na janela comum (abril de 2013 a outubro de 2026), as bolsas federais de mestrado e doutorado perderam cerca de um terço do valor real; em salários mínimos, a queda é maior, e todas as agências perdem.
 - Os intervalos entre reajustes foram longos: 118 meses para CNPq e CAPES e 104 meses para a FAPEMIG, de 2013 a 2021, com reajustes mais frequentes na FAPEMIG a partir de 2021.
 - Há apenas **sete decisões de reajuste independentes**, o que limita a potência dos testes. A diferença entre agências federais e estadual não é estatisticamente distinguível, embora tenha a direção esperada.
 - O artigo inclui a declaração de uso de inteligência artificial generativa (Apêndice A).
 
-O arquivo é um rascunho: algumas referências ainda têm campos a completar (URLs, datas de acesso e dados de publicação de atos normativos).
+Todas as referências bibliográficas e URLs que foram utilizadas para dar maior veracidade ao trabalho foram expostas nas referências bibliográficas do artigo.
 
 ---
 
@@ -123,12 +123,13 @@ O arquivo `bolsas-cotas-concedidas.csv` é distribuído como publicado pelo Esta
 
 ## Licença
 
-*A definir pelo autor.* 
+*Uso público.* 
 
 ## Como citar
 
-*A definir após a conclusão do artigo (autor, título, ano, URL do repositório).*
+*(GONÇALVES, 2026)*
+GONÇALVES, Gustavo Teixeira Costa. Poder de compra das bolsas de pesquisa do CNPq, da CAPES e da FAPEMIG em Minas Gerais. 2026. Artigo (Graduação em Ciências Econômicas) – Universidade Federal de Juiz de Fora, Juiz de Fora, 2026
 
 ## Autoria
 
-Artigo e código desenvolvidos como trabalho de economia. O desenvolvimento do código e a redação foram assistidos por ferramentas de inteligência artificial generativa, conforme a declaração do Apêndice A do artigo. As decisões metodológicas, a conferência das fontes oficiais e a interpretação dos resultados são de responsabilidade do autor.
+Artigo e código desenvolvidos como trabalho de economia da disciplina "Introdução a Modelagem Econômica e Ciência de Dados". O desenvolvimento do código e a redação foram assistidos por ferramentas de inteligência artificial generativa, conforme a declaração do Apêndice A do artigo. As IAs de LLM, como Chatgpt e Claude foram utilizados para a construção dos dados e adequação da escrita nas normas ABNT. As decisões metodológicas, a conferência das fontes oficiais e a interpretação dos resultados são de responsabilidade do autor.
